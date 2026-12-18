@@ -1814,8 +1814,8 @@
   "chair": "林佑穎",
   "gm": "陳明男",
   "listed": "2016-09-20",
-  "cap": 1791420920.0,
-  "shares": 179142092.0,
+  "cap": 1766540920.0,
+  "shares": 176654092.0,
   "web": "http://www.dyaco.com",
   "addr": "(104)台北市中山區松江路111號12樓"
  },
@@ -4416,7 +4416,7 @@
   "listed": "2000-09-11",
   "cap": 1526486880.0,
   "shares": 152648688.0,
-  "web": "www.zippy.com.tw/tw",
+  "web": "https://www.zippy.com/tw/",
   "addr": "新北市五股區五權路48號4樓"
  },
  "2421": {
@@ -6702,8 +6702,8 @@
   "chair": "石浩吉",
   "gm": "林盟傑",
   "listed": "2002-07-22",
-  "cap": 1295658510.0,
-  "shares": 129565851.0,
+  "cap": 1294258510.0,
+  "shares": 129425851.0,
   "web": "www.jh.com.tw",
   "addr": "新北市新店區中興路二段192號7樓"
  },
@@ -7794,8 +7794,8 @@
   "chair": "洪進揚",
   "gm": "楊弘文",
   "listed": "2006-10-24",
-  "cap": 79891973370.0,
-  "shares": 7989197337.0,
+  "cap": 80243733370.0,
+  "shares": 8024373337.0,
   "web": "http://www.innolux.com",
   "addr": "新竹科學園區苗栗縣竹南鎮科學路160號"
  },
@@ -10290,8 +10290,8 @@
   "chair": "劉鈞",
   "gm": "黃怡暾",
   "listed": "2004-11-08",
-  "cap": 2177792570.0,
-  "shares": 217779257.0,
+  "cap": 2181312570.0,
+  "shares": 218131257.0,
   "web": "www.adlinktech.com",
   "addr": "桃園市龜山區華亞一路66號"
  },
@@ -10758,8 +10758,8 @@
   "chair": "謝宏波",
   "gm": "高健榮",
   "listed": "2003-09-22",
-  "cap": 4833910390.0,
-  "shares": 483391039.0,
+  "cap": 4933090390.0,
+  "shares": 493309039.0,
   "web": "www.wnc.com.tw",
   "addr": "新竹科學園區園區二路20號"
  },
@@ -11005,8 +11005,8 @@
   "chair": "黃國棟",
   "gm": "黃國棟",
   "listed": "2016-06-21",
-  "cap": 1237871960.0,
-  "shares": 123787196.0,
+  "cap": 1240528940.0,
+  "shares": 124052894.0,
   "web": "http://www.anjitek.com",
   "addr": "台南市安南區科技五路19號"
  },
@@ -14801,7 +14801,7 @@
   "chair": "侯佑霖",
   "gm": "羅俊英",
   "listed": "2012-02-24",
-  "cap": 691825000.0,
+  "cap": 694555000.0,
   "shares": 69182500.0,
   "web": "www.startravel.com.tw",
   "addr": "7F., No. 161、163, Sec. 2, Minsheng E. Rd., Zhongshan Dist.Taipei City, Taiwan"
@@ -18132,7 +18132,7 @@
   "cap": 357949590.0,
   "shares": 35794959.0,
   "web": "https://www.twes.com.tw/",
-  "addr": "12 F.-4, No. 112, Sec. 2, Chang'an E. Rd., Zhongshan Dist., Taipei CityZhongshan Dist., Taipei City 104, Taiwan"
+  "addr": "14 F., No. 155, Songjiang Rd., Zhongshan Dist., Taipei CityZhongshan Dist., Taipei City 104, Taiwan"
  },
  "4533": {
   "n": "協易機",
@@ -23067,7 +23067,7 @@
   "mkt": "上櫃",
   "ind": "資訊服務業",
   "chair": "施宣輝",
-  "gm": "施宣輝",
+  "gm": "齊祖杰",
   "listed": "2020-12-25",
   "cap": 222000000.0,
   "shares": 22200000.0,
@@ -24421,8 +24421,8 @@
   "chair": "王明慶",
   "gm": "陳坤山",
   "listed": "2015-06-09",
-  "cap": 1116227700.0,
-  "shares": 111622770.0,
+  "cap": 1122962290.0,
+  "shares": 112296229.0,
   "web": "www.enr.com.tw",
   "addr": "61 , Heng  Shan  Road , Yen-Chau  HsiangKaohsiung  Taiwan  R.O.C"
  },
@@ -25894,5 +25894,57 @@
   "shares": 22731271.0,
   "web": "https://tsagroup.com.tw/",
   "addr": "16 F., No. 218, Sec. 3, New Taipei Blvd., Xinzhuang DistNew Taipei City 242032, Taiwan (R.O.C.)"
+ },
+ "8058": {
+  "n": "耐特",
+  "full": "耐特科技材料股份有限公司",
+  "mkt": "上市",
+  "ind": "其他電子業",
+  "chair": "陳&#21234;森",
+  "gm": "陳宇涵",
+  "listed": "2026-12-17",
+  "cap": 688000000.0,
+  "shares": 68800000.0,
+  "web": "https://www.nytex.com.tw",
+  "addr": "彰化縣埤頭鄉興農村彰水路4段468巷6號"
+ },
+ "4565": {
+  "n": "宏偉",
+  "full": "宏偉電機工業股份有限公司",
+  "mkt": "上櫃",
+  "ind": "電機機械",
+  "chair": "黃埮城",
+  "gm": "陳顯堂",
+  "listed": "2026-12-18",
+  "cap": 617400000.0,
+  "shares": 61740000.0,
+  "web": "http://www.volbin.com",
+  "addr": "No.33, Wuquan 5th Rd., Wugu Dist., New Taipei City 248,Taiwan (R.O.C.)"
+ },
+ "7801": {
+  "n": "華芸科技",
+  "full": "華芸科技股份有限公司",
+  "mkt": "上櫃",
+  "ind": "資訊服務業",
+  "chair": "施崇棠",
+  "gm": "蘇世勇",
+  "listed": "2026-12-18",
+  "cap": 208000000.0,
+  "shares": 20800000.0,
+  "web": "https://www.asustor.com/",
+  "addr": "3F No.,136, Daye Rd., Beitou Dist.,Taipei 112, Taiwan"
+ },
+ "7872": {
+  "n": "登豐",
+  "full": "登豐微電子股份有限公司",
+  "mkt": "上櫃",
+  "ind": "半導體業",
+  "chair": "王源銘",
+  "gm": "王源銘",
+  "listed": "2026-12-18",
+  "cap": 328200000.0,
+  "shares": 32820000.0,
+  "web": "http://www.gstekic.com",
+  "addr": "6 F., No. 366, Gongjian Rd., Xizhi Dist., New Taipei City 221012, Taiwan6 F., No. 366, Gongjian Rd., Xizhi Dist."
  }
 }
