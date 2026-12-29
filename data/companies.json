@@ -25998,5 +25998,44 @@
   "shares": 27000000.0,
   "web": "https://npic-group.com/",
   "addr": "PO BOX 472,HARBOUR PLACE, 2ND FLOOR, 103 SOUTH CHURCH STREE,"
+ },
+ "6599": {
+  "n": "普達系統",
+  "full": "普達系統股份有限公司",
+  "mkt": "上櫃",
+  "ind": "電腦及週邊設備業",
+  "chair": "翁宗斌",
+  "gm": "胡木鎮",
+  "listed": "2026-12-29",
+  "cap": 245000000.0,
+  "shares": 24500000.0,
+  "web": "http://www.poindus.com",
+  "addr": "5F., No. 59, Lane 77, Xingai Rd., Neihu Dist.,Taipei, Taiwan, R.O.C."
+ },
+ "7762": {
+  "n": "吉晟生",
+  "full": "吉晟生技股份有限公司",
+  "mkt": "上櫃",
+  "ind": "生技醫療業",
+  "chair": "楊朝堂",
+  "gm": "林亮光",
+  "listed": "2026-12-29",
+  "cap": 653913340.0,
+  "shares": 65391334.0,
+  "web": "https://www.petpharmbio.com",
+  "addr": "1-2F., No. 141、143, Hougang 1st Rd., Xinzhuang DistNew Taipei City 242051 , Taiwan (R.O.C.)"
+ },
+ "7881": {
+  "n": "科明",
+  "full": "科明儀器股份有限公司",
+  "mkt": "上櫃",
+  "ind": "生技醫療業",
+  "chair": "江勁賢",
+  "gm": "江勁賢",
+  "listed": "2026-12-29",
+  "cap": 270000000.0,
+  "shares": 27000000.0,
+  "web": "https://www.eyecaretech.com.tw",
+  "addr": "13 F.-1, No. 366, Zhonghe Rd., Zhonghe Dist.New Taipei City 235605, Taiwan (R.O.C.)"
  }
 }
