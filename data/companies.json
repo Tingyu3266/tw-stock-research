@@ -4076,8 +4076,8 @@
   "chair": "邱順建",
   "gm": "顏光裕",
   "listed": "1998-10-26",
-  "cap": 5155126410.0,
-  "shares": 515512641.0,
+  "cap": 5155456410.0,
+  "shares": 515545641.0,
   "web": "www.realtek.com",
   "addr": "新竹科學園區創新二路2號"
  },
@@ -5181,8 +5181,8 @@
   "chair": "王雪紅",
   "gm": "王雪紅",
   "listed": "2002-03-26",
-  "cap": 8360970860.0,
-  "shares": 836097086.0,
+  "cap": 8370322860.0,
+  "shares": 837032286.0,
   "web": "http://www.htc.com",
   "addr": "桃園市桃園區興華路21巷1號"
  },
@@ -7495,8 +7495,8 @@
   "chair": "林憲銘",
   "gm": "林建勳",
   "listed": "2003-08-19",
-  "cap": 34298422500.0,
-  "shares": 3429842250.0,
+  "cap": 34298022500.0,
+  "shares": 3429802250.0,
   "web": "www.wistron.com",
   "addr": "新竹縣竹北市智慧路1號"
  },
@@ -16892,7 +16892,7 @@
   "mkt": "上櫃",
   "ind": "其他電子業",
   "chair": "謝詠芬",
-  "gm": "施韋",
+  "gm": "謝詠芬",
   "listed": "2009-08-18",
   "cap": 716846960.0,
   "shares": 71684696.0,
@@ -19899,7 +19899,7 @@
   "listed": "2000-11-08",
   "cap": 1476826290.0,
   "shares": 147682629.0,
-  "web": "http://lfe-ww.com/zh-hant/",
+  "web": "https://www.lfe.com.tw",
   "addr": "NO.225,LANE 54,SEC.2,AN HO ROND.TAINAN, TAIWAN, R.O.C."
  },
  "5468": {
@@ -25084,8 +25084,8 @@
   "chair": "楊瑞明",
   "gm": "楊文和",
   "listed": "2024-10-23",
-  "cap": 189977550.0,
-  "shares": 18997755.0,
+  "cap": 192977550.0,
+  "shares": 19297755.0,
   "web": "http://www.changingtec.com",
   "addr": "2F, 48 Park Ave.2, Hsinchu Science Park,Hsinchu 30844,TaiwanHsinchin ,Taiwan"
  },
